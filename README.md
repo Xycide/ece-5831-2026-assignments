@@ -63,6 +63,13 @@ Compares two cat and dog classifiers on a limited dataset and tests word encodin
 * [A_09/Module_9_1.ipynb](A_09/Module_9_1.ipynb) - Displays augmented images and compares a CNN trained from scratch with pretrained MobileNetV2.
 * [A_09/Module_9_2.ipynb](A_09/Module_9_2.ipynb) - Builds a vocabulary and tests how `TextProcess` converts words to IDs and back.
 
+### [A10 Assignment 10](A_10/README.md)
+
+Trains and tests neural networks for movie review classification and housing price regression.
+
+* [A_10/imdb.ipynb](A_10/imdb.ipynb) - Classifies IMDB reviews as positive or negative and discusses sample predictions.
+* [A_10/boston_housing.ipynb](A_10/boston_housing.ipynb) - Compares predicted and actual median home values on the Boston Housing test set.
+
 ### [Final Project - Tetris Neural Network](Final%20Project/README.md)
 Implements endless single-player Marathon and a NumPy neural network trained on the falling-piece game. Includes random and heuristic baselines and the November 20 preliminary results.
 
