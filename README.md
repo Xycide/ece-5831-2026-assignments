@@ -55,3 +55,17 @@ Trains and evaluates a two-layer Keras network on MNIST and a CNN on cat and dog
 
 * A_08/Two_layer_net.ipynb - MNIST training, test metrics, and sample predictions
 * A_08/CNN_cat_dog.ipynb - Dataset preparation, CNN training, evaluation, and sample predictions
+
+### [A09 Assignment 09](A_09/README.md)
+
+Compares two cat and dog classifiers on a limited dataset and tests word encoding and decoding.
+
+* [A_09/Module_9_1.ipynb](A_09/Module_9_1.ipynb) - Displays augmented images and compares a CNN trained from scratch with pretrained MobileNetV2.
+* [A_09/Module_9_2.ipynb](A_09/Module_9_2.ipynb) - Builds a vocabulary and tests how `TextProcess` converts words to IDs and back.
+
+### [Final Project - Tetris Neural Network](Final%20Project/README.md)
+Implements endless single-player Marathon and a NumPy neural network trained on the falling-piece game. Includes random and heuristic baselines and the November 20 preliminary results.
+
+* Final Project/src - Game, agents, training, evaluation, and plotting code
+* Final Project/notebooks/final_project.ipynb - Earlier placement-only prototype experiment
+* Final Project/docs/progress_update.md - Progress update and initial evaluation

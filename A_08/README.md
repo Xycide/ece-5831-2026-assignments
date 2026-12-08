@@ -3,11 +3,11 @@
 
 This folder contains the files required for the 8th assignment in ECE 5831.
 
-### [Two_layer_net.ipynb](Two_layer_net.ipynb)
+### Two_layer_net.ipynb
 
 Contains the `TwoLayerNetKeras` class to train and test a two-layer neural network on handwritten digits. The notebook shows the loss and accuracy over 10 epochs and the output for 10 test images. The network reached 97.41% test accuracy with a test loss of 0.0870.
 
-### [CNN_cat_dog.ipynb](CNN_cat_dog.ipynb)
+### CNN_cat_dog.ipynb
 
 Jupyter notebook which uses a convolutional neural network to classify cat and dog images. It reads `data_from_kaggle.zip` from the assignment folder. A fresh clone needs a copy of this file from Canvas.
 
